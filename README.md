@@ -27,9 +27,9 @@ It showcases my continuous learning journey and commitment to developing strong 
 
 ## 🤖 Ai Enabled Certifications
 
-### ✔ IBM Generative Ai For Data Analyst Professional Certificate  
-- Issued by: Coursera & IBM  
-- Skills: Gain skills in prompt engineering, AI-assisted SQL, Excel, data storytelling, and automating data workflows for real-world analytics.
+### ✔ Google Ai Professional Certificate  
+- Issued by: Coursera & Google  
+- Skills: Gain skills in AI-powered data analysis, prompt engineering, research, content creation, and AI application development.
 - *Certificate Link Coming Soon*
 
 ---
